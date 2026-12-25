@@ -10,7 +10,6 @@
     "bilibili_cn/metacubex_bilibili",
     "bilibili_intl/metacubex_bilibili_intl",
     "apple_cn/metacubex_apple_cn",
-    "apple_cn/666os_apple_cn",
     "apple_global/metacubex_apple",
     "microsoft_cn/metacubex_microsoft_cn",
     "microsoft_global/metacubex_microsoft",
@@ -25,7 +24,6 @@
     "disney/metacubex_disney",
     "news_media/666os_newsmedia",
     "crypto/666os_crypto",
-    "emby/666os_emby_domain",
     "emby/666os_emby_ip",
     "speedtest/666os_speedtest",
     "steam_cn/metacubex_steam_cn",
@@ -34,7 +32,10 @@
     "games_global/metacubex_games",
     "locationdks/666os_locationdks"
   ],
-  "failed": [],
+  "failed": [
+    "apple_cn/666os_apple_cn",
+    "emby/666os_emby_domain"
+  ],
   "skipped": [],
   "mirrored_mrs": [
     "ads__metacubex_ads.mrs",
@@ -46,7 +47,6 @@
     "bilibili_cn__metacubex_bilibili.mrs",
     "bilibili_intl__metacubex_bilibili_intl.mrs",
     "apple_cn__metacubex_apple_cn.mrs",
-    "apple_cn__666os_apple_cn.mrs",
     "apple_global__metacubex_apple.mrs",
     "microsoft_cn__metacubex_microsoft_cn.mrs",
     "microsoft_global__metacubex_microsoft.mrs",
@@ -61,7 +61,6 @@
     "disney__metacubex_disney.mrs",
     "news_media__666os_newsmedia.mrs",
     "crypto__666os_crypto.mrs",
-    "emby__666os_emby_domain.mrs",
     "emby__666os_emby_ip.mrs",
     "speedtest__666os_speedtest.mrs",
     "steam_cn__metacubex_steam_cn.mrs",
